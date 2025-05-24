@@ -22,7 +22,7 @@ La carpeta resultant tindrà el nom que l'usuari ha introduit a l'input i contin
 2. Una carpeta per URL al directori principal anomenada *idioma*_paràgrafs. 
 3. Cada carpeta contindrà tants fitxers .txt com paràgrafs tingui el contingut de l'URL, els quals estaràn numerats.
 
-## Segons part: Anàlisi de Sentiments i .csv
+## Segona part: Anàlisi de Sentiments i .csv
 
 _Runtime:_ **Python**
 
