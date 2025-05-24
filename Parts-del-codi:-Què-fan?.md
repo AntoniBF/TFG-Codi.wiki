@@ -44,9 +44,20 @@ Aquest codi serveix per a fer les representacions gràfiques a partir del .csv c
 
 La _string_ introduida a la variable _conte_ també sera al títol de la gràfica per identificar-la: "Valors de sentiments per llengua: _conte_"
 
-Hi ha dues funcions creades.
+Hem creat dues funcions:
 
 1. ### plot_sentiments(dades_conte, "DE", "FR", "ES", "EN", glue("Valors de sentiment per llengua: {conte}")))
 >  Crearà la gràfica amb línies que uneixen els punts.
 2. ### plot_sentiments_regression(dades_conte, "DE", "FR", "ES", "EN", glue("Valors de sentiment per llengua: {conte}")))
 >  Crearà la gràfica sense punts, una línia de regressió per a cada llengua
+
+
+## Quarta part: Coeficients de correlació
+
+_Runtime_: **R**
+
+Aquest bloc de codi és molt breu. Serveix per a calcular els coeficients de correlació entre totes les llengües. 
+
+Nomes cal modificar una variable ("conte") per a poder-lo executar sobre les dades que ens interessen. 
+
+L'output del codi és un fitxer .csv que inclou el màtrix; el nom del fitxer és *conte*_correlacions.csv.
