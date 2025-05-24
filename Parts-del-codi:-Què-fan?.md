@@ -8,7 +8,7 @@ El codi consta de 4 parts:
 4. Càlcul dels coeficients de correlació
 
 
-## Primera part: Web Scraping
+## Primera part: _Web Scraping_
 
 _Runtime:_ **Python**
 
@@ -46,9 +46,9 @@ La _string_ introduida a la variable _conte_ també sera al títol de la gràfic
 
 Hem creat dues funcions:
 
-1. ### plot_sentiments(dades_conte, "DE", "FR", "ES", "EN", glue("Valors de sentiment per llengua: {conte}")))
+1. **plot_sentiments(dades_conte, "DE", "FR", "ES", "EN", glue("Valors de sentiment per llengua: {conte}")))**
 >  Crearà la gràfica amb línies que uneixen els punts.
-2. ### plot_sentiments_regression(dades_conte, "DE", "FR", "ES", "EN", glue("Valors de sentiment per llengua: {conte}")))
+2. **plot_sentiments_regression(dades_conte, "DE", "FR", "ES", "EN", glue("Valors de sentiment per llengua: {conte}")))**
 >  Crearà la gràfica sense punts, una línia de regressió per a cada llengua
 
 
