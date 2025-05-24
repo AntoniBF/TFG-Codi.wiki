@@ -1,11 +1,11 @@
-En aquesta wiki explicarem com funcionen els blocs de quedi que hem emprat durant l'elaboració del nostre TFG.
+En aquesta pàgina explicarem com funcionen els blocs de codi que hem emprat durant l'elaboració del nostre TFG.
 
 El codi consta de 4 parts:
 
 1. _Web Scraping_.
 2. Anàlisi de sentiments i estructurar els resultats en fitxers .csv.
 3. Representacions gràfiques
-4.Càlcul dels coeficients de correlació
+4. Càlcul dels coeficients de correlació
 
 
 ## Primera part: Web Scraping
